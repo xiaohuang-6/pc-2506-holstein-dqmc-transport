@@ -1,0 +1,8 @@
+[PASS] manifest.json: 10 gzipped artifacts verified (gz + raw SHA-256)
+[PASS] grid & schema: 8 shards x 28 points = 224 rows (128 chains/point)
+[PASS] free-fermion (lambda=0, 28 pts): max|dn|=4.41e-09 max|dG0|=3.80e-09 max|dsigma|=4.77e-09 max_n_err=2.56e-16
+[PASS] clean regime (lambda<=0.80, 168/168 pts): all positivity & boundedness checks passed
+[PASS] strong-coupling audit (lambda>=1.00, 56 pts): exactly 16/56 ill-conditioned rows flagged & excluded
+[PASS] L=8, beta=2.0, lam=0.45: sigma(w0=1.0)/sigma(w0=0.5)=18.77x | Z_ME=(0.614, 0.620) | kurt=(1.426, 1.852)
+[PASS] L=8 crossover brackets: w0=0.5 in lam (0.15, 0.30); w0=1.0 in lam (0.30, 0.45)
+OK: PC-2506 verification passed.

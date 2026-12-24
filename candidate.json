@@ -1,0 +1,38 @@
+{
+  "problem_id": "PC-002506",
+  "title": "Electron-phonon transport theory near the polaron breakdown of the Migdal approximation",
+  "status": "partially_resolved",
+  "submission_type": "computational_benchmark_partial",
+  "model": "2D spinful Holstein model on LxL square lattice with PBC (t=1, M=1, hbar=k_B=1, mu=-0.5)",
+  "method": "Sign-problem-free DQMC with dynamical quantum phonons + local Matsubara Migdal-Eliashberg benchmark",
+  "grid": {
+    "L": [6, 8],
+    "omega0": [0.5, 1.0],
+    "beta": [1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0],
+    "lambda": [0.0, 0.15, 0.3, 0.45, 0.6, 0.8, 1.0, 1.25],
+    "n_shards": 8,
+    "n_total_points": 224,
+    "n_clean_points_lambda_le_0p80": 168,
+    "n_flagged_ill_conditioned_lambda_ge_1p00": 16,
+    "n_chains_per_point": 128
+  },
+  "key_verified_numbers": {
+    "lambda_0_max_abs_dn_vs_independent_free": 4.41e-9,
+    "lambda_0_max_abs_dG0_vs_independent_free": 3.80e-9,
+    "lambda_0_max_abs_dsigma_vs_independent_free": 4.77e-9,
+    "L8_beta2_lambda0p45_omega0p5_sigma_ratio": 0.0077,
+    "L8_beta2_lambda0p45_omega1p0_sigma_ratio": 0.1445,
+    "L8_beta2_lambda0p45_omega0p5_kurtosis": 1.426,
+    "L8_beta2_lambda0p45_omega1p0_kurtosis": 1.852,
+    "L8_beta2_lambda0p45_omega0p5_Z_ME": 0.614,
+    "L8_beta2_lambda0p45_omega1p0_Z_ME": 0.620,
+    "L8_crossover_bracket_omega0p5_lambda": [0.15, 0.3],
+    "L8_crossover_bracket_omega1p0_lambda": [0.3, 0.45]
+  },
+  "limitations": [
+    "No closed-form analytical theory beyond Migdal-Eliashberg / Prange-Kadanoff.",
+    "Imaginary-time proxies only (no real-frequency analytic continuation for sigma(omega) or lifetimes).",
+    "Fixed chemical potential mu=-0.5 (density varies with lambda and beta).",
+    "16 of 56 strong-coupling points at lambda >= 1.00 show double-precision ill-conditioning in solve_displaced_block and are excluded from physical claims."
+  ]
+}
